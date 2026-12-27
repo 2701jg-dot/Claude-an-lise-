@@ -145,6 +145,23 @@
             "thumbnail_resolucao": "1280x720",
             "thumbnail_ok": true
           }
+        },
+        {
+          "numero": 5,
+          "posicao_playlist": null,
+          "id": "kq6rjQhVru8",
+          "titulo": "NE PAS se LAVER Pendant 10 ANS ?",
+          "titulo_ingles": "What If You Went 10 YEARS Without Showering?",
+          "url": "https://www.youtube.com/watch?v=kq6rjQhVru8",
+          "canal": "TOI",
+          "data_publicacao": "2026-12-14",
+          "duracao_s": 966,
+          "idioma_audio": "fr",
+          "video": "VIDEO_05.mp4",
+          "thumbnail": "THUMBNAIL_05.jpg",
+          "descricao": "Et Si tu ne te Lavais pas Pendant 10 ANS ?\n\n\nautres videos :\n\nEt Si Tu pouvais choisir ta VITESSE chaque Matin ?\n\nDans Cette VILLE, Personne ne marche sur le SOL...\n\n\nSi vous avez aimer cette vidéo hésitez pas me le dire ca me ferais plaisir merci à vous",
+          "visualizacoes_na_coleta": 2931061,
+          "nota": "Vídeo extra pedido depois; não faz parte da playlist de 12."
         }
       ]
     },
